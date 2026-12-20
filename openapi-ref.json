@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "RefTest API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/x": {
+      "$ref": "https://webhook.site/0402b758-f93a-4ef2-a618-f840a1f72f03/path.json"
+    }
+  }
+}
