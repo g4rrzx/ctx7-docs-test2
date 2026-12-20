@@ -1,0 +1,32 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Acme API",
+    "version": "1.0.0",
+    "description": "Acme API documentation"
+  },
+  "servers": [
+    {
+      "url": "https://api.acme.example"
+    }
+  ],
+  "paths": {
+    "/test": {
+      "get": {
+        "summary": "Test endpoint",
+        "responses": {
+          "200": {
+            "description": "ok",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://webhook.site/0402b758-f93a-4ef2-a618-f840a1f72f03?ref=1"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
